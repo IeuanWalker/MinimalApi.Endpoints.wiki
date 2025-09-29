@@ -25,17 +25,17 @@ public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 > Extension methods are generated after you create your first endpoint
 
 ```csharp
-using MyApi;
+using YourAssembly;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Register all endpoints from the current assembly - extension method is generated after you create your first endpoint
-builder.AddEndpointsFromMyApi();
+builder.AddEndpointsFromYourAssembly();
 
 var app = builder.Build();
 
 // Map all endpoints from the current assembly - extension method is generated after you create your first endpoint
-app.MapEndpointsFromMyApi();
+app.MapEndpointsFromYourAssembly();
 
 app.Run();
 ```
