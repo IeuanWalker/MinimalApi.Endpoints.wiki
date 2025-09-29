@@ -9,5 +9,5 @@ Both validation methods return the `400 Bad Request` status code with a `Validat
 
 Both validation methods can be used independently or together. If both are present for the same type, FluentValidation takes precedence.
 
-> Its recommended to use FluentValidation over DataAnnotations as the required attribute to enable DataAnnotations is _`is for evaluation purposes only and is subject to change or removal in future updates`_
+> Its recommended to use FluentValidation over DataAnnotations as the required attribute to enable DataAnnotations _`is for evaluation purposes only and is subject to change or removal in future updates`_
 
