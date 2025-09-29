@@ -1,3 +1,5 @@
+> Be sure to read and follow the [validation set-up](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation) that's required, regardless of the validation method used
+
 Create validators by implementing `AbstractValidator<T>` for your request models. The source generator will automatically detect and wire up the validators.
 
 ```csharp
