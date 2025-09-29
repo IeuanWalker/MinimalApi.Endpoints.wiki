@@ -7,7 +7,7 @@ builder.Services.AddProblemDetails();
 
 Both validation methods return the `400 Bad Request` status code with a `ValidationProblem` response containing detailed error information if validation fails.
 
-Both validation methods can be used independently or together. If both are present for the same type, FluentValidation takes precedence.
+Both validation methods can be used independently with the same project. If both are present for the same type, FluentValidation is used, and DataAnnotation validation is disabled.
 
-> Its recommended to use FluentValidation over DataAnnotations as the required attribute to enable DataAnnotations _`is for evaluation purposes only and is subject to change or removal in future updates`_
+> It's recommended to use FluentValidation over DataAnnotations as the required attribute to enable DataAnnotations to work _`is for evaluation purposes only and is subject to change or removal in future updates`_
 
