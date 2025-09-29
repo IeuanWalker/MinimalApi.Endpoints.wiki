@@ -1,4 +1,4 @@
-- [Getting started](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Getting-started)
+- [Getting started](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki)
 - Endpoints
    - [Interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
    - [HTTP Verbs](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
