@@ -1,1 +1,9 @@
-- [Getting started](/get)
+- [Getting started](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Getting-started)
+- Endpoints
+   - [Interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
+   - [HTTP Verbs](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
+   - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
+- [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+   - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+   - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+   - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
