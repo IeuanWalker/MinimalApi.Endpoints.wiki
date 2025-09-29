@@ -36,7 +36,7 @@ public class GetAllTodosEndpoint : IEndpointWithoutRequest<ResponseModel[]>
             .Version(1.0);
     }
 
-    public async Task<ResponseModel[]> HandleAsync(CancellationToken ct)
+    public async Task<ResponseModel[]> Handle(CancellationToken ct)
     {
         // Implementation
         return await GetTodosAsync();
