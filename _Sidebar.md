@@ -5,5 +5,5 @@
    - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping)
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
-   - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+   - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
    - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
