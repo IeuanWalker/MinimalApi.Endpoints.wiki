@@ -13,7 +13,7 @@ public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 		builder.Get("/api/HelloWorld");
 	}
 
-	public async Task<string> HandleAsync(CancellationToken ct)
+	public async Task<string> Handle(CancellationToken ct)
 	{
 		return await Task.FromResult("Hello world");
 	}
