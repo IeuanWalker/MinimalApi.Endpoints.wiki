@@ -1,7 +1,7 @@
 - [Getting started](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki)
 - Endpoints
    - [Interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Interfaces)
-   - [HTTP Verbs](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
+   - [HTTP Verbs](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/HTTP-Verbs)
    - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
