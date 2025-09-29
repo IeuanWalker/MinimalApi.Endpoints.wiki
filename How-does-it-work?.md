@@ -14,7 +14,7 @@ app.MapEndpointsFromYourAssembly();     // Maps all routes
 ## Source-generated code explanation 
 
 Here is a basic endpoint _(left)_ and the source-generated code _(right)_ - 
-<img width="1507" height="550" alt="image" src="https://github.com/user-attachments/assets/89799e9f-32f9-4f22-a2d9-19d523a3ef7c" />
+<img width="753.5" height="275" alt="image" src="https://github.com/user-attachments/assets/89799e9f-32f9-4f22-a2d9-19d523a3ef7c" />
 
 The `HelloWorldEndpoint` class is registered as a scoped class for DI. It is then injected into the minimal api registration, and the `Handle` method is called as the request delegate.
 
