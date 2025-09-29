@@ -6,4 +6,4 @@
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
    - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
-   - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+   - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
