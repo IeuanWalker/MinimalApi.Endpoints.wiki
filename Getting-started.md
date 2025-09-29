@@ -5,9 +5,6 @@
 ```
 
 2. Create your first endpoint
-
-> Extension methods are generated after you create your first endpoint
-
 ```csharp
 public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 {
@@ -24,6 +21,9 @@ public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 ```
 
 3. Register your endpoint
+
+> Extension methods are generated after you create your first endpoint
+
 ```csharp
 using MyApi;
 
