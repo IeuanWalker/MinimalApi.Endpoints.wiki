@@ -11,7 +11,7 @@ public class CreateUserEndpoint : IEndpoint<RequestModel, ResponseModel>
             .DisableValidation();
     }
 
-    public async Task<ResponseModel> HandleAsync(RequestModel request, CancellationToken ct)
+    public async Task<ResponseModel> Handle(RequestModel request, CancellationToken ct)
     {
         // Manual validation can be performed here if needed
         // No automatic validation is applied
