@@ -1,6 +1,6 @@
 > Be sure to read and follow the [validation set-up](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation) that's required, regardless of the validation method used
 
-To use data annotation validation, you must register validation in the progrma.cs -
+To use DataAnnotation validation, you must register validation in the program.cs -
 ```csharp
 builder.Services.AddValidation();
 ```
