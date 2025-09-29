@@ -1,15 +1,26 @@
-## Installation
-
-Add the NuGet package to your project:
+1. Add the NuGet package to your project:
 
 ```xml
 <PackageReference Include="IeuanWalker.MinimalApi.Endpoints" Version="1.0.0" />
 ```
 
-### Basic Setup
+2. Create your first endpoint
+```csharp
+public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
+{
+	public static void Configure(RouteHandlerBuilder builder)
+	{
+		builder.Get("/api/HelloWorld");
+	}
 
-1. **Configure your Program.cs**:
+	public async Task<string> HandleAsync(CancellationToken ct)
+	{
+		return await Task.FromResult("Hello world");
+	}
+}
+```
 
+3. Register your endpoint
 ```csharp
 using MyApi;
 
@@ -24,28 +35,4 @@ var app = builder.Build();
 app.MapEndpointsFromMyApi();
 
 app.Run();
-```
-
-## Creating Endpoints
-
-### Endpoint with Request and Response
-
-```csharp
-using IeuanWalker.MinimalApi.Endpoints;
-
-public class GetUserEndpoint : IEndpoint<RequestModel, ResponseModel>
-{
-    public static void Configure(RouteHandlerBuilder builder)
-    {
-        builder
-            .Get("/users/{id}")
-            .RequestAsParameters();
-    }
-
-    public async Task<ResponseModel> Handle(RequestModel request, CancellationToken ct)
-    {
-        // Your endpoint logic here
-        return new ResponseModel { Name = "John Doe", Id = request.Id };
-    }
-}
 ```
