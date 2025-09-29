@@ -25,3 +25,7 @@ Within the configure method, we have `.Get("/api/HelloWorld")`, this is used to 
 On line 29 of the source-generated code, you can see it calls the HelloWorldEndpoint configure method, which allows you to have full control of the minimal api endpoint.
 
 
+____
+
+As you can see, this is just a thin abstraction/ syntax sugar on top of minimal API's. Which means you can press F12 on the extension methods at any time to copy the generated code, and remove the dependency on this library.
+
