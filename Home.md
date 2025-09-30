@@ -1,7 +1,7 @@
 1. Add the NuGet package to your project:
 
-```xml
-<PackageReference Include="IeuanWalker.MinimalApi.Endpoints" Version="1.0.0" />
+```
+Install-Package IeuanWalker.MinimalApi.Endpoints
 ```
 
 2. Create your first endpoint
