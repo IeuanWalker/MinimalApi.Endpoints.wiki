@@ -48,7 +48,7 @@ public class CreateUserEndpoint : IEndpoint<RequestModel, ResponseModel>
             .WithSummary("Create a new user")
     }
 
-    public async Task<ResponseModel> HandleAsync(RequestModel request, CancellationToken ct)
+    public async Task<ResponseModel> Handle(RequestModel request, CancellationToken ct)
     {
         // Request is automatically validated using FluentValidation before reaching this method
         // If validation fails, a 400 Bad Request with detailed validation errors is returned
