@@ -8,5 +8,5 @@
    - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
    - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
 - OpenApi extensions
-   - [WithResponse]()
+   - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
 - [How does it work?](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/How-does-it-work%3F)
