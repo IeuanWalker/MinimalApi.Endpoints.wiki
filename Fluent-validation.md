@@ -4,6 +4,8 @@ Simply write your validators by inheriting the `Validator<TRequest>` base class 
 
 You don't need to register your validators with the DI container. That is automatically taken care of automatically.
 
+>Validators are used as singletons for performance reasons. I.e. there will only ever be one instance of a validator type. All requests to an endpoint will use that single instance for validating the incoming request. You should not maintain state in your validators.
+
 ```csharp
 using FluentValidation;
 
