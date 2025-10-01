@@ -1,6 +1,8 @@
 > Be sure to read and follow the [validation set-up](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation) that's required, regardless of the validation method used
 
-Create validators by implementing `AbstractValidator<T>` for your request models. The source generator will automatically detect and wire up the validators.
+Simply write your validators by inheriting the `Validator<TRequest>` base class like below.
+
+You don't need to register your validators with the DI container. That is automatically taken care of automatically.
 
 ```csharp
 using FluentValidation;
@@ -14,7 +16,7 @@ public class RequestModel
 }
 
 // Validator must be in the same assembly as your endpoints
-public class RequestValidator : AbstractValidator<RequestModel>
+public class RequestValidator : Validator<RequestModel>
 {
     public RequestValidator()
     {
@@ -56,3 +58,29 @@ public class CreateUserEndpoint : IEndpoint<RequestModel, ResponseModel>
     }
 }
 ```
+
+If a request is received that doesn't meet the above model validation criteria, a 400 bad request response will be sent to the client automatically with the following json body describing the error details:
+
+```json
+{
+  "type": "https://tools.ietf.org/html/rfc9110#section-15.5.1",
+  "title": "One or more validation errors occurred.",
+  "status": 400,
+  "errors": {
+    "Name": [
+      "'Name' must not be empty.",
+      "The length of 'Name' must be at least 2 characters. You entered 0 characters."
+    ],
+    "Email": [
+      "'Email' must not be empty.",
+      "'Email' is not a valid email address."
+    ],
+    "Age": [
+      "Age must be between 18 and 120"
+    ]
+  },
+  "traceId": "00-039d4323451ef13ab4abd757f4bb277e-7d6fc13ff381e98b-00"
+}
+```
+
+
