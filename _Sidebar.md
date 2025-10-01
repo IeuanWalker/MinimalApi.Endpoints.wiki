@@ -3,6 +3,7 @@
    - [Interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Interfaces)
    - [HTTP Verbs](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/HTTP-Verbs)
    - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping)
+   - [Returning multiple different responses](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Multiple-response-types)
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
    - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
