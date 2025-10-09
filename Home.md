@@ -4,7 +4,24 @@
 Install-Package IeuanWalker.MinimalApi.Endpoints
 ```
 
-2. Create your first endpoint
+2. Register your endpoint
+```csharp
+using YourAssembly;
+
+var builder = WebApplication.CreateBuilder(args);
+
+// Register all endpoints from the selected assembly
+builder.AddEndpointsFromYourAssembly();
+
+var app = builder.Build();
+
+// Map all endpoints from the selected assembly
+app.MapEndpointsFromYourAssembly();
+
+app.Run();
+```
+
+3. Create your first endpoint
 ```csharp
 public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 {
@@ -20,22 +37,8 @@ public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 }
 ```
 
-3. Register your endpoint
+And thats its, run your API and test your endpoints.
 
-> Extension methods are generated after you create your first endpoint
+> Tip: Press F12 on the extension methods to view the minimal api code its generated for you
 
-```csharp
-using YourAssembly;
 
-var builder = WebApplication.CreateBuilder(args);
-
-// Register all endpoints from the current assembly - extension method is generated after you create your first endpoint
-builder.AddEndpointsFromYourAssembly();
-
-var app = builder.Build();
-
-// Map all endpoints from the current assembly - extension method is generated after you create your first endpoint
-app.MapEndpointsFromYourAssembly();
-
-app.Run();
-```
