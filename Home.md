@@ -37,7 +37,9 @@ public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 }
 ```
 
-And thats its, run your API and test your endpoints.
+____________
+
+And that's it, run your API and test your endpoints.
 
 > Tip: Press F12 on the extension methods to view the minimal api code its generated for you
 
