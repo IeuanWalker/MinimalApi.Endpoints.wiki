@@ -1,10 +1,14 @@
-1. Add the NuGet package to your project:
+### 1. Installation
+
+Install the NuGet package:
 
 ```
-Install-Package IeuanWalker.MinimalApi.Endpoints
+dotnet add package IeuanWalker.MinimalApi.Endpoints
 ```
 
-2. Register your endpoint
+### 2. Register Your Endpoints
+> The source generator automatically creates extension methods named after your assembly. For example, if your assembly is `YourAssembly`, you'll get `AddEndpointsFromYourAssembly()` and `MapEndpointsFromYourAssembly()`.
+
 ```csharp
 using YourAssembly;
 
@@ -21,7 +25,8 @@ app.MapEndpointsFromYourAssembly();
 app.Run();
 ```
 
-3. Create your first endpoint
+### 3. Create your first endpoint
+
 ```csharp
 public class HelloWorldEndpoint : IEndpointWithoutRequest<string>
 {
