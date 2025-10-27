@@ -18,8 +18,8 @@ public class CreateTodoEndpoint : IEndpoint<RequestModel, Results<Ok<ResponseMod
             .Post("/api/todos")
             .WithSummary("Create a new todo")
             .WithDescription("Creates a new todo item")
-            .Produces<ResponseModel>(201)
-            .Produces(409); // Conflict
+            .Produces<ResponseModel>(200) // Not needed - minimal api will auto-document based on the results return type
+            .Produces(409); // Not needed - minimal api will auto-document based on the results return type
     }
 
     public async Task<Results<Ok<ResponseModel>, Conflict>> HandleAsync(RequestModel request, CancellationToken ct)
