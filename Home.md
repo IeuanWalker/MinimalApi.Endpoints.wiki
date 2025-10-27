@@ -2,6 +2,8 @@
 
 Install the NuGet package:
 
+[![Nuget](https://img.shields.io/nuget/v/IeuanWalker.MinimalApi.Endpoints)](https://www.nuget.org/packages/IeuanWalker.MinimalApi.Endpoints) [![Nuget](https://img.shields.io/nuget/dt/IeuanWalker.MinimalApi.Endpoints)](https://www.nuget.org/packages/IeuanWalker.MinimalApi.Endpoints) 
+
 ```
 dotnet add package IeuanWalker.MinimalApi.Endpoints
 ```
