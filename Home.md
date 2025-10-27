@@ -46,6 +46,6 @@ ____________
 
 And that's it, run your API and test your endpoints.
 
-> Tip: Press F12 on the extension methods to view the minimal api code its generated for you
+> **Tip**: Press F12 on the extension methods to view the minimal api code its generated for you
 
 
