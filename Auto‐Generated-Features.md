@@ -23,9 +23,9 @@ If you don't explicitly call `.WithTags()`, tags are automatically extracted fro
 - `POST /api/v1/todos` → Tag: `"Todos"` (skips "api" and version segments)
 - `DELETE /weatherforecast` → Tag: `"Weatherforecast"`
 
-OpenAPI/Swagger uses tags to group related endpoints.
+OpenAPI/Swagger uses tags to group related endpoints together.
 
-You can override this by calling `.WithTags("YourCustomTag")` in your `Configure` of either the endpoint or the [group](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping).
+You can override this by calling `.WithTags("YourCustomTag")` in your `Configure` method of either the endpoint or the [group](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping).
 
 ## Why This Matters
 
