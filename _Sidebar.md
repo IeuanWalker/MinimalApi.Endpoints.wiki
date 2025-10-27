@@ -1,4 +1,5 @@
-- [Getting started](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki)
+**Getting Started**
+- [Installation & Setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki)
 - [How does it work](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/How-does-it-work)
 
 **Endpoints**
