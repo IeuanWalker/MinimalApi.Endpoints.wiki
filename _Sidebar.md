@@ -5,6 +5,7 @@
    - [Request binding](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Request-binding)
    - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping)
    - [Returning multiple different responses](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Multiple-response-types)
+   - [Dependency injection](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Dependency-injection)
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
    - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
