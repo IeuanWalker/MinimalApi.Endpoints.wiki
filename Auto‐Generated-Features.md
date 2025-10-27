@@ -7,9 +7,12 @@ If you don't explicitly call `.WithName()`, endpoints get an auto-generated name
 - Route pattern
 - Sequential number
 
-**Example**:
-- `GET /api/v1/users` → `get_Users_0`
-- `POST /api/todos` → `post_Todos_1`
+**Examples**:
+- `GET /api/users/{id}` → Tag: `"Users"`
+- `POST /api/v1/todos` → Tag: `"Todos"` (skips "api" and version segments)
+- `DELETE /weatherforecast` → Tag: `"Weatherforecast"`
+
+Tags are used by OpenAPI/Swagger to group related endpoints.
 
 You can override this by calling `.WithName("YourCustomName")` in your `Configure` method.
 
@@ -21,3 +24,11 @@ If you don't explicitly call `.WithTags()`, tags are automatically extracted fro
 - `DELETE /weatherforecast` → Tag: "Weatherforecast"
 
 You can override this by calling `.WithTags("YourCustomTag")` in your `Configure` of either the endpoint or the [group](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping).
+
+## Why This Matters
+
+These auto-generated values ensure:
+- ✅ Every endpoint has a unique, trackable name
+- ✅ OpenAPI documentation is automatically organized
+- ✅ You don't need to manually maintain metadata for simple cases
+- ✅ You retain full control to override when needed
