@@ -11,13 +11,12 @@
    - [Dependency injection](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Dependency-injection)
 
 **Validation**
-- [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+- [Validation overview](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
    - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
    - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
 
 **OpenAPI & Documentation**
-- OpenApi extensions
-   - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
-   - [Auto-Generated Features](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-Features)
+- [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
+- [Auto-Generated Features](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-Features)
 
