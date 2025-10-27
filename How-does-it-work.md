@@ -1,4 +1,4 @@
-1. **Create endpoint classes** implementing one of the [endpoint interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Endpoints)
+1. **Create endpoint classes** implementing one of the [endpoint interfaces](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Interfaces)
 2. **Source generator scans** your assembly at compile time for all the endpoints
 3. **Generates extension methods** for dependency injection and route mapping
 4. **Call the extensions** in your `Program.cs`:
