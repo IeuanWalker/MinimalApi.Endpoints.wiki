@@ -12,4 +12,5 @@
    - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
 - OpenApi extensions
    - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
+   - [Auto-Generated Features](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-Features)
 - [How does it work](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/How-does-it-work)
