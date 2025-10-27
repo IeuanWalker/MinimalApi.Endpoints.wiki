@@ -6,6 +6,7 @@
    - [Grouping](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Grouping)
    - [Returning multiple different responses](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Multiple-response-types)
    - [Dependency injection](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Dependency-injection)
+
 **Validation**
 - [Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
    - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
