@@ -11,10 +11,10 @@
 - [Dependency injection](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Dependency-injection)
 
 **Validation**
-- [Validation overview](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
-   - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
-   - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
-   - [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
+- [Validation setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+- [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
+- [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
+- [Disabling Validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
 
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
