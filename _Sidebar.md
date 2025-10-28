@@ -18,5 +18,5 @@
 
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
-- [Auto-generated features](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-Features)
+- [Auto-generated metadata](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-Features)
 
