@@ -9,23 +9,23 @@ dotnet add package IeuanWalker.MinimalApi.Endpoints
 ```
 
 ### 2. Register Your Endpoints
-> The source generator automatically creates extension methods named after your assembly. For example, if your assembly is `YourAssembly`, you'll get `AddEndpointsFromYourAssembly()` and `MapEndpointsFromYourAssembly()`.
-
 ```csharp
 using YourAssembly;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Register all endpoints from the selected assembly
-builder.AddEndpointsFromYourAssembly();
+// Register all endpoints
+builder.AddEndpoints();
 
 var app = builder.Build();
 
-// Map all endpoints from the selected assembly
-app.MapEndpointsFromYourAssembly();
+// Map all endpoints
+app.MapEndpoints();
 
 app.Run();
 ```
+
+> If you have endpoints in multiple assemblies/ projects, there are the following extension methods `.AddEndpointsFromAssembly()` and `.MapEndpointsFromAssembly()`. _(replace assembly with the assembly the endpoints are located in)_
 
 ### 3. Create your first endpoint
 
