@@ -1,5 +1,9 @@
 The `SecuritySchemeTransformer` automatically documents all registered authentication schemes in your OpenAPI specification. It supports Bearer tokens, Basic auth, API Keys, OAuth2, OpenID Connect, and custom schemes.
 
+Because it adds the security schemes to the OpenAPI JSON document, it allows Scalar to display the authentication options.
+
+<img width="765" height="309" alt="image" src="https://github.com/user-attachments/assets/768483d6-27dd-48f7-8614-a9a33014132e" />
+
 ## Basic Usage
 
 The simplest way to add security scheme documentation:
