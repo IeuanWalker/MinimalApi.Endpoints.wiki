@@ -1,4 +1,4 @@
-This extension method automatically documents all registered authentication schemes in your OpenAPI specification. It supports Bearer tokens, Basic auth, API Keys, OAuth2, OpenID Connect, and custom schemes.
+This extension method automatically documents all registered authentication schemes into your OpenAPI specification. It supports Bearer tokens, Basic auth, API Keys, OAuth2, OpenID Connect, and custom schemes.
 
 Because it adds the authentication schemes to the OpenAPI JSON document, it allows Scalar to display the authentication options.
 
