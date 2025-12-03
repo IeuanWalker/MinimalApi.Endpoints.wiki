@@ -19,6 +19,6 @@
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
 - [Authentication schemes](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authentication-schemes)
-- [Authentication policies and requirements](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authentication-policies-and-requirements)
+- [Authorization policies and requirements](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authorization-policies-and-requirements)
 - [Auto-Generated metadata](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-metadata)
 
