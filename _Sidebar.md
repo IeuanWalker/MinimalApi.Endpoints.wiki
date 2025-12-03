@@ -18,5 +18,6 @@
 
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
+- [Security scheme transformer](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Security-Scheme-Transformer)
 - [Auto-Generated metadata](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-metadata)
 
