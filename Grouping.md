@@ -30,7 +30,7 @@ public class GetAllTodosEndpoint : IEndpointWithoutRequest<ResponseModel[]>
     {
         builder
             .Group<TodoEndpointGroup>()  // Reference the endpoint group
-            .Get("/")                    // Relative path within the group
+            .Get()                    // Relative path within the group
             .WithSummary("Get all todos")
             .WithDescription("Retrieves all todos from the store")
             .Version(1.0);
