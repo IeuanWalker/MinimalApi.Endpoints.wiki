@@ -23,3 +23,5 @@ public class RequestModel
     // ... properties
 }
 ```
+
+> I do advise to use the FluentValidation option over DataAnnotation. Not only is FluentValidation more customizable, if `ValidatableType` is ever removed _(which is possible due to the warning)_, then a new approach will need to be taken.
