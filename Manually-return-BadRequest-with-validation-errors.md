@@ -2,7 +2,7 @@
 `ProblemHttpResult` with the standard validation error shape.
 
 ## Basic usage
-Simply add errors to an instance of `ValidationErrors<T>` and set the return type to `ProblemHttpResult` and return calling `.ToProblemResponse()`
+Simply set the return type to `ProblemHttpResult`, add errors to an instance of `ValidationErrors<T>` and return the bad request by calling `.ToProblemResponse()`
 
 ```csharp
 public sealed class CreateRequestEndpoint : IEndpoint<RequestModel, Results<Ok, ProblemHttpResult>>
