@@ -7,7 +7,7 @@ builder.Services.AddOpenApi(options =>
 	options.EnhancePropertiesAndValidation(
 		autoDocumentFluentValidation: true,         // Default: true
 		autoDocumentDataAnnotationValidation: true, // Default: true
-		appendRulesToPropertyDescription: true      // Default: true (global switch)
+		appendRulesToPropertyDescription: true      // Default: true (global setting, can also be controlled on a per request or per property basis - https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithValidationRules#appendrulestopropertydescription)
 	);
 });
 ```
