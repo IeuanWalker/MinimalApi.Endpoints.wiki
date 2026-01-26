@@ -34,10 +34,12 @@ Automatically inlines supported types (int, double, long, string, arrays, lists,
 
 ## Full enum documentation
 Enriches enum schemas with values, names, and descriptions (also covers FluentValidation enum rules like `IsEnumName` / `IsInEnum`).
+
 <img width="478" height="693" alt="image" src="https://github.com/user-attachments/assets/b06d8578-ff8b-495c-9df5-62e0316ba8b0" />
 
 ## Automatic validation documentation
 Documents rules discovered from DataAnnotations and FluentValidation, and applies them to request bodies and parameters.
+
 <img width="518" height="440" alt="image" src="https://github.com/user-attachments/assets/e6863f58-f7d1-454a-bdff-a1d573335def" />
 
 ## Manual rules via `WithValidationRules`
