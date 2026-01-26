@@ -98,6 +98,7 @@ Using this property you can control whether rules get listed in the property des
 ```csharp
 .WithValidationRules<RequestModel>(x =>
 {
-	x.Property(p => p.Test).AppendRulesToPropertyDescription(false);
+	x.AppendRulesToPropertyDescription(false); // Disable rule appending for all properties in RequestModel
+	x.Property(p => p.Test).AppendRulesToPropertyDescription(false); // Disable rule appending for specific property within RequestModel
 });
 ```
