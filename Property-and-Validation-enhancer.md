@@ -39,7 +39,7 @@ Improves Enum documentation whether its a direct enum or string/ ints that use F
 ## Auto document DataAnnotations and FluentValidation
 <img width="518" height="440" alt="image" src="https://github.com/user-attachments/assets/e6863f58-f7d1-454a-bdff-a1d573335def" />
 
-## Ability to manually document rules, via `WithValidation`
-If you dont want to auto document validation rules using DataAnnotation/ FluentValidation or you have additional validation yours that are checked as part of the endpoint handling, then you can manually documents these using the WithValidation extension method. Check out its related doc
+## Ability to manually document rules, via `WithValidationRules`
+If you don't want to auto document validation rules using DataAnnotation/ FluentValidation or you have additional validation yours that are checked as part of the endpoint handling, then you can manually documents these using the WithValidationRulesextension method. Check out its related doc - https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithValidationRules
 
 
