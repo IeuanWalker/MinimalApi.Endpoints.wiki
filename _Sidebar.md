@@ -15,6 +15,7 @@
 - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
 - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
 - [Disabling validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
+- [Manually return BadRequest with validation errors](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Manually-return-BadRequest-with-validation-errors)
 
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
