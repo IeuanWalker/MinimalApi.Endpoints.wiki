@@ -21,4 +21,5 @@
 - [Authentication schemes](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authentication-schemes)
 - [Authorization policies and requirements](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authorization-policies-and-requirements)
 - [Auto-Generated metadata](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Auto%E2%80%90Generated-metadata)
+- [Property and Validation enhancer](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Property-and-Validation-enhancer)
 
