@@ -1,6 +1,6 @@
 This library doesn’t replace ASP.NET Core output caching - it just has some extra features
 
-## 1. Register output caching services
+### 1. Register output caching services
 
 ```csharp
 var builder = WebApplication.CreateBuilder(args);
@@ -15,7 +15,7 @@ builder.AddEndpoints();
 var app = builder.Build();
 ```
 
-## 2. Add middleware (order matters)
+### 2. Add middleware (order matters)
 
 Output caching is middleware-driven, so **pipeline order is important**.
 
@@ -45,7 +45,7 @@ app.Run();
 
 If `UseOutputCache()` is placed before authentication/authorization you can get unexpected behavior, including caching the wrong variant of a response.
 
-## 3. Cache an endpoint
+### 3. Cache an endpoint
 
 Output caching is configured using the endpoint’s `RouteHandlerBuilder`.
 
