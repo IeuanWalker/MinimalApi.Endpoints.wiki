@@ -11,7 +11,7 @@
 - [Dependency injection](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Dependency-injection)
 
 **Validation**
-- [Validation setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
+- [Setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Validation)
 - [Data annotations](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Data-annotations)
 - [Fluent validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Fluent-validation)
 - [Disabling validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
