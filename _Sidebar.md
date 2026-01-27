@@ -17,6 +17,11 @@
 - [Disabling validation](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Disable-Validation)
 - [Manually return BadRequest with validation errors](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Manually-return-BadRequest-with-validation-errors)
 
+**Output Caching**
+- [Setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/OutputCache-Setup)
+- [Authenticated response caching]()
+- [ETag and If-None-Match]()
+
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
 - [Authentication schemes](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authentication-schemes)
