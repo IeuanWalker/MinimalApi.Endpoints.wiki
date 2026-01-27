@@ -2,9 +2,9 @@ By default, ASP.NET Core output caching does **not** cache authenticated respons
 
 This library provides an opt-in policy to allow output caching for authenticated requests.
 
-## 1. Follow the [setup guide](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/OutputCache-Setup) and ensure that the middleware order is correct
+### 1. Follow the [setup guide](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/OutputCache-Setup) and ensure that the middleware order is correct
 
-## 2. Use the custom policy on an endpoint
+### 2. Use the custom policy on an endpoint
 ```csharp
 public class CachedAuthenticatedEndpoint : IEndpointWithoutRequest<string>
 {
