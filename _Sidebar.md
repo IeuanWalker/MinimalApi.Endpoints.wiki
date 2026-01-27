@@ -20,7 +20,7 @@
 **Output Caching**
 - [Setup](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/OutputCache-Setup)
 - [Authenticated response caching](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/Authenticated-response-caching)
-- [ETag and If-None-Match]()
+- [ETag and If-None-Match](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/ETag-and-If%E2%80%90None%E2%80%90Match)
 
 **OpenAPI & Documentation**
 - [WithResponse](https://github.com/IeuanWalker/MinimalApi.Endpoints/wiki/WithResponse)
