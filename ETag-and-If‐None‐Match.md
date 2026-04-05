@@ -35,7 +35,9 @@ public class GetItemEndpoint : IEndpointWithoutRequest<ItemModel>
 
 	public static void Configure(RouteHandlerBuilder builder)
 	{
-		builder.Get("/items/{id:int}");
+		builder
+			.Get("/items/{id:int}")
+			.CacheOutput(TimeSpan.FromMinutes(5));
 	}
 
 	public async Task<ItemModel> Handle(CancellationToken ct)
